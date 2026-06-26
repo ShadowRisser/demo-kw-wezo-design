@@ -1,2 +1,3 @@
-# demo-kw-wezo-design
-Premium Kuwait car detailing demo website
+# Demo Kuwait Wezo Design
+
+Premium demo page for Kuwait car detailing/protection outreach. Placeholder visuals only.
